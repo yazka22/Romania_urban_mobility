@@ -1,0 +1,2 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_fare_url,agency_phone
+1,"SCTP Iasi",https://www.sctpiasi.ro,Europe/Bucharest,ro,https://www.sctpiasi.ro/tarife/tarife-bilete-calatorie,+40800110427

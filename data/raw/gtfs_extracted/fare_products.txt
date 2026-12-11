@@ -1,0 +1,12 @@
+fare_product_id,fare_product_name,amount,currency
+product_urban,Bilet Urban 1 calatorie (120min),4.00,RON
+product_metro_z1,Bilet Metropolitan 2h,7.00,RON
+product_metro_z2,Bilet Metropolitan 3h,9.00,RON
+pass_urban_30d,Abonament Urban Nominal 30 zile,130.00,RON
+pass_urban_7d,Abonament Urban Nominal 7 zile,35.00,RON
+pass_urban_1d,Abonament Urban Nominal 1 zi,13.00,RON
+pass_urban_tourist_3d,Abonament Urban Turist 3 zile,30.00,RON
+pass_urban_6m,Abonament Urban Unic 6 luni,650.00,RON
+pass_urban_12m,Abonament Urban Unic 12 luni,1300.00,RON
+pass_metro_30d,Abonament Metropolitan 30 zile,320.00,RON
+pass_metro_12m,Abonament Metropolitan 12 luni,2700.00,RON
