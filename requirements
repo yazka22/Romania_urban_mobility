@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+folium
+matplotlib
+seaborn
+scikit-learn
+xgboost
+jupyter
+google-cloud-bigquery
