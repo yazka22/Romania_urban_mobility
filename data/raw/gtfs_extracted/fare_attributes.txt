@@ -1,4 +1,0 @@
-fare_id,price,currency_type,payment_method,transfers,transfer_duration
-fare_urban,4.00,RON,0,,7200
-fare_metro_z1,7.00,RON,0,,7200
-fare_metro_z2,9.00,RON,0,,10800

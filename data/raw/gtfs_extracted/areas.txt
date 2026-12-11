@@ -1,3 +1,0 @@
-area_id,area_name
-city,Municipiul Iasi
-metro,Zona Metropolitana

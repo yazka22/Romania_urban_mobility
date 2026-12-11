@@ -1,9 +1,0 @@
-fare_id,origin_id,destination_id
-fare_urban,city,city
-fare_metro_z1,metro,city
-fare_metro_z1,city,metro
-fare_metro_z1,metro,metro
-fare_metro_z2,city,city
-fare_metro_z2,city,metro
-fare_metro_z2,metro,city
-fare_metro_z2,metro,metro
